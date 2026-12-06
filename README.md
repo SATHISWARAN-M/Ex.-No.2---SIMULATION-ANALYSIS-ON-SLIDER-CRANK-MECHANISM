@@ -45,6 +45,12 @@
 
 ## Output
 <img width="1163" height="977" alt="image" src="https://github.com/user-attachments/assets/74ef5dea-99c9-47cf-88a8-922af1785169" />
+<img width="1122" height="777" alt="image" src="https://github.com/user-attachments/assets/26034131-6b2d-487f-a122-53d56aeb3ac2" />
+<img width="986" height="377" alt="image" src="https://github.com/user-attachments/assets/10f9d94a-74f3-473c-818e-2da93ab5255b" />
+<img width="1135" height="772" alt="image" src="https://github.com/user-attachments/assets/a1d50912-c5da-42b2-b45c-c4aa3a3e94cf" />
+<img width="997" height="375" alt="image" src="https://github.com/user-attachments/assets/87e10a81-b693-4635-a69a-5adf9c4e7f52" />
+
+
 
 
 ### Name:
